@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Clock",
+  "description": "A modern, aesthetic digital clock with real-time updates, date display, and customizable dark/light modes.",
+  "requestFramePermissions": []
+}
